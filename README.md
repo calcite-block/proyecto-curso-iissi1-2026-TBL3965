@@ -386,7 +386,19 @@ El entrenador será el profesional encargado de impartir las clases y actividade
 - Comprobar que el administrador puede consultar las máquinas de una sala y modificar su estado (operativa, en mantenimiento o averiada).
 
 #### R.F.12. Consulta de administradores
-- 
+- Como administrador del gimnasio quiero registrar y consultar los datos del personal de administración para controlar quién tiene permisos de gestión del sistema.
+
+##### Prueba de aceptación
+
+- Comprobar que un administrador puede registrar un nuevo perfil de administrador introduciendo sus datos personales obligatorios (DNI, nombre, apellidos, teléfono y email) y que el sistema almacena correctamente la información.
+
+- Comprobar que el sistema permite consultar y modificar los datos de un administrador registrado, verificando que los cambios quedan guardados.
+
+- Comprobar que el sistema impide registrar un administrador con datos obligatorios incompletos, con formato incorrecto o con un DNI ya existente en el sistema sin vincularlo como persona existente.
+
+- Comprobar que el sistema impide eliminar el único administrador activo del gimnasio.
+
+- Se debe aplicar la regla de negocio R.N.10 y la regla de negocio R.N.14.
 
 #### 4.1.1. Requisitos de información
 
@@ -522,7 +534,12 @@ Como socio quiero consultar qué máquinas hay en el gimnasio y qué músculos t
 -  Un socio no puede mantener más de una reserva activa para una misma clase programada. Si ya dispone de una reserva activa, el sistema debe impedir que registre otra para esa misma sesión.
 -  Un socio intenta hacer una reserva a una clase que ya tiene reservada, y no lo permite.
 -  Un socio intenta hacer una reserva a una clase que no tiene reservada y lo permite.
-  
+
+##### R.N.14. Restricciones para permanencia de administrador activo
+- El sistema debe contar en todo momento con al menos un administrador registrado y activo para garantizar la gestión y el mantenimiento operativo del gimnasio.
+- Se intenta dar de baja o eliminar al último administrador del sistema, y el sistema no lo permite.
+- Se intenta dar de baja a un administrador cuando existe al menos otro administrador activo, y el sistema sí lo permite.
+
 ### 4.2. Mapa de historias de usuario (opcional)
 
 ### 4.3. Requisitos no funcionales (opcional)
@@ -715,37 +732,39 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 
 ### 6.1. Requisitos y entidades
 
-| Requisito | Persona | Socio | Entrenador | Plan | Matrícula | Cuota | Reserva | Clase | Horario | Sala | Máquina | Músculo |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| R.I.01 | X | X | X |   |   |   | X | X | X | X |   |   |
-| R.I.02 |   | X |   |   |   | X |   |   |   |   |   |   |
-| R.I.03 |   |   |   |   |   |   | X | X | X | X |   |   |
-| R.I.04 | X |   | X |   |   |   | X | X | X | X |   |   |
-| R.I.05 |   |   |   |   |   |   |   |   |   | X | X | X |
-| R.F.01 | X | X |   |   |   |   |   |   |   |   |   |   |
-| R.F.02 |   |   |   | X |   |   |   |   |   |   |   |   |
-| R.F.03 |   | X |   | X | X |   |   |   |   |   |   |   |
-| R.F.04 |   | X |   |   | X |   |   |   |   |   |   |   |
-| R.F.05 | X |   | X |   |   |   |   |   |   |   |   |   |
-| R.F.06 |   |   | X |   |   |   |   | X | X | X |   |   |
-| R.F.07 |   |   |   |   |   |   |   | X | X | X |   |   |
-| R.F.08 |   |   | X |   |   |   |   | X | X | X |   |   |
-| R.F.09 |   | X |   |   | X |   | X | X | X | X |   |   |
-| R.F.10 |   | X |   |   | X | X |   |   |   |   |   |   |
-| R.F.11 |   |   |   |   |   |   |   |   |   | X | X | X |
-| R.N.01 |   | X |   |   | X |   | X |   |   |   |   |   |
-| R.N.02 |   | X |   |   | X |   |   |   |   |   |   |   |
-| R.N.03 |   |   | X |   |   |   |   | X | X | X |   |   |
-| R.N.04 |   |   |   |   |   |   | X | X |   | X |   |   |
-| R.N.05 |   | X |   |   | X |   | X | X | X |   |   |   |
-| R.N.06 |   |   |   |   | X |   |   |   |   |   |   |   |
-| R.N.07 |   |   |   | X |   |   |   |   |   |   |   |   |
-| R.N.08 |   |   |   |   |   |   |   | X |   | X |   |   |
-| R.N.09 |   |   |   |   |   | X |   |   |   |   |   |   |
-| R.N.10 | X | X |   |   | X | X | X |   |   |   |   |   |
-| R.N.11 |   |   | X |   |   |   |   | X | X |   |   |   |
-| R.N.12 |   |   |   |   |   |   |   | X | X | X |   |   |
-| R.N.13 |   | X |   |   |   |   | X | X |   |   |   |   |
+| Requisito | Persona | Socio | Entrenador | Administrador | Plan | Matrícula | Cuota | Reserva | Clase | Horario | Sala | Máquina | Músculo |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| R.I.01 | X | X | X |   |   |   |   | X | X | X | X |   |   |
+| R.I.02 |   | X |   |   |   |   | X |   |   |   |   |   |   |
+| R.I.03 |   |   |   |   |   |   |   | X | X | X | X |   |   |
+| R.I.04 | X |   | X |   |   |   |   | X | X | X | X |   |   |
+| R.I.05 |   |   |   |   |   |   |   |   |   |   | X | X | X |
+| R.F.01 | X | X |   |   |   |   |   |   |   |   |   |   |   |
+| R.F.02 |   |   |   |   | X |   |   |   |   |   |   |   |   |
+| R.F.03 |   | X |   |   | X | X |   |   |   |   |   |   |   |
+| R.F.04 |   | X |   |   |   | X |   |   |   |   |   |   |   |
+| R.F.05 | X |   | X |   |   |   |   |   |   |   |   |   |   |
+| R.F.06 |   |   | X |   |   |   |   |   | X | X | X |   |   |
+| R.F.07 |   |   |   |   |   |   |   |   | X | X | X |   |   |
+| R.F.08 |   |   | X |   |   |   |   |   | X | X | X |   |   |
+| R.F.09 |   | X |   |   |   | X |   | X | X | X | X |   |   |
+| R.F.10 |   | X |   |   |   | X | X |   |   |   |   |   |   |
+| R.F.11 |   |   |   |   |   |   |   |   |   |   | X | X | X |
+| R.F.12 | X |   |   | X |   |   |   |   |   |   |   |   |   |
+| R.N.01 |   | X |   |   |   | X |   | X |   |   |   |   |   |
+| R.N.02 |   | X |   |   |   | X |   |   |   |   |   |   |   |
+| R.N.03 |   |   | X |   |   |   |   |   | X | X | X |   |   |
+| R.N.04 |   |   |   |   |   |   |   | X | X |   | X |   |   |
+| R.N.05 |   | X |   |   |   | X |   | X | X | X |   |   |   |
+| R.N.06 |   |   |   |   |   | X |   |   |   |   |   |   |   |
+| R.N.07 |   |   |   |   | X |   |   |   |   |   |   |   |   |
+| R.N.08 |   |   |   |   |   |   |   |   | X |   | X |   |   |
+| R.N.09 |   |   |   |   |   |   | X |   |   |   |   |   |   |
+| R.N.10 | X | X |   | X |   | X | X | X |   |   |   |   |   |
+| R.N.11 |   |   | X |   |   |   |   |   | X | X |   |   |   |
+| R.N.12 |   |   |   |   |   |   |   |   | X | X | X |   |   |
+| R.N.13 |   | X |   |   |   |   |   | X | X |   |   |   |   |
+| R.N.14 | X |   |   | X |   |   |   |   |   |   |   |   |   |
 
 ### 6.2. Requisitos y asociaciones
 
@@ -767,6 +786,7 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.F.09 |   | X |   |   | X | X | X |   | X |   |   |
 | R.F.10 |   | X |   | X |   |   |   |   |   |   |   |
 | R.F.11 |   |   |   |   |   |   |   |   |   | X | X |
+| R.F.12 | X |   |   |   |   |   |   |   |   |   |   |
 | R.N.01 |   | X |   |   | X |   |   |   |   |   |   |
 | R.N.02 |   | X |   |   |   |   |   |   |   |   |   |
 | R.N.03 |   |   |   |   |   |   | X | X | X |   |   |
@@ -780,40 +800,43 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.N.11 |   |   |   |   |   |   |   | X | X |   |   |
 | R.N.12 |   |   |   |   |   |   | X |   | X |   |   |
 | R.N.13 |   |   |   |   | X | X |   |   |   |   |   |
+| R.N.14 | X |   |   |   |   |   |   |   |   |   |   |
 
 ### 6.3. Requisitos y restricciones
 
-| Requisito | R.N.01 | R.N.02 | R.N.03 | R.N.04 | R.N.05 | R.N.06 | R.N.07 | R.N.08 | R.N.09 | R.N.10 | R.N.11 | R.N.12 | R.N.13 |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| R.I.01 |   |   | X |   |   |   |   |   |   |   |   |   |   |
-| R.I.02 |   |   |   |   |   |   |   |   | X | X |   |   |   |
-| R.I.03 |   |   |   | X |   |   |   | X |   |   |   | X |   |
-| R.I.04 |   |   |   | X | X |   |   |   |   |   |   |   |   |
-| R.I.05 |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| R.F.01 |   |   |   |   |   |   |   |   |   | X |   |   |   |
-| R.F.02 |   |   |   |   |   |   | X |   |   |   |   |   |   |
-| R.F.03 |   | X |   |   |   | X |   |   |   |   |   |   |   |
-| R.F.04 |   |   |   |   |   | X |   |   |   | X |   |   |   |
-| R.F.05 |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| R.F.06 |   |   | X |   |   |   |   | X |   |   | X | X |   |
-| R.F.07 |   |   |   |   |   |   |   | X |   |   |   | X |   |
-| R.F.08 |   |   | X |   |   |   |   |   |   |   | X | X |   |
-| R.F.09 | X |   |   | X | X |   |   |   |   | X |   |   | X |
-| R.F.10 |   |   |   |   |   |   |   |   | X |   |   |   |   |
-| R.F.11 |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| R.N.01 | X |   |   |   |   |   |   |   |   |   |   |   |   |
-| R.N.02 |   | X |   |   |   |   |   |   |   |   |   |   |   |
-| R.N.03 |   |   | X |   |   |   |   |   |   |   |   |   |   |
-| R.N.04 |   |   |   | X |   |   |   |   |   |   |   |   |   |
-| R.N.05 |   |   |   |   | X |   |   |   |   |   |   |   |   |
-| R.N.06 |   |   |   |   |   | X |   |   |   |   |   |   |   |
-| R.N.07 |   |   |   |   |   |   | X |   |   |   |   |   |   |
-| R.N.08 |   |   |   |   |   |   |   | X |   |   |   |   |   |
-| R.N.09 |   |   |   |   |   |   |   |   | X |   |   |   |   |
-| R.N.10 |   |   |   |   |   |   |   |   |   | X |   |   |   |
-| R.N.11 |   |   |   |   |   |   |   |   |   |   | X |   |   |
-| R.N.12 |   |   |   |   |   |   |   |   |   |   |   | X |   |
-| R.N.13 |   |   |   |   |   |   |   |   |   |   |   |   | X |
+| Requisito | R.N.01 | R.N.02 | R.N.03 | R.N.04 | R.N.05 | R.N.06 | R.N.07 | R.N.08 | R.N.09 | R.N.10 | R.N.11 | R.N.12 | R.N.13 | R.N.14 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| R.I.01 |   |   | X |   |   |   |   |   |   |   |   |   |   |   |
+| R.I.02 |   |   |   |   |   |   |   |   | X | X |   |   |   |   |
+| R.I.03 |   |   |   | X |   |   |   | X |   |   |   | X |   |   |
+| R.I.04 |   |   |   | X | X |   |   |   |   |   |   |   |   |   |
+| R.I.05 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| R.F.01 |   |   |   |   |   |   |   |   |   | X |   |   |   |   |
+| R.F.02 |   |   |   |   |   |   | X |   |   |   |   |   |   |   |
+| R.F.03 |   | X |   |   |   | X |   |   |   |   |   |   |   |   |
+| R.F.04 |   |   |   |   |   | X |   |   |   | X |   |   |   |   |
+| R.F.05 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| R.F.06 |   |   | X |   |   |   |   | X |   |   | X | X |   |   |
+| R.F.07 |   |   |   |   |   |   |   | X |   |   |   | X |   |   |
+| R.F.08 |   |   | X |   |   |   |   |   |   |   | X | X |   |   |
+| R.F.09 | X |   |   | X | X |   |   |   |   | X |   |   | X |   |
+| R.F.10 |   |   |   |   |   |   |   |   | X |   |   |   |   |   |
+| R.F.11 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| R.F.12 |   |   |   |   |   |   |   |   |   | X |   |   |   | X |
+| R.N.01 | X |   |   |   |   |   |   |   |   |   |   |   |   |   |
+| R.N.02 |   | X |   |   |   |   |   |   |   |   |   |   |   |   |
+| R.N.03 |   |   | X |   |   |   |   |   |   |   |   |   |   |   |
+| R.N.04 |   |   |   | X |   |   |   |   |   |   |   |   |   |   |
+| R.N.05 |   |   |   |   | X |   |   |   |   |   |   |   |   |   |
+| R.N.06 |   |   |   |   |   | X |   |   |   |   |   |   |   |   |
+| R.N.07 |   |   |   |   |   |   | X |   |   |   |   |   |   |   |
+| R.N.08 |   |   |   |   |   |   |   | X |   |   |   |   |   |   |
+| R.N.09 |   |   |   |   |   |   |   |   | X |   |   |   |   |   |
+| R.N.10 |   |   |   |   |   |   |   |   |   | X |   |   |   |   |
+| R.N.11 |   |   |   |   |   |   |   |   |   |   | X |   |   |   |
+| R.N.12 |   |   |   |   |   |   |   |   |   |   |   | X |   |   |
+| R.N.13 |   |   |   |   |   |   |   |   |   |   |   |   | X |   |
+| R.N.14 |   |   |   |   |   |   |   |   |   |   |   |   |   | X |
 
 -- fin entregable 2 --
 
@@ -838,6 +861,10 @@ Socios(personaId, fechaNacimiento, fechaAlta)
     FK(personaId)/Personas
 
 Entrenadores(personaId, especialidad)
+    PK(personaId)
+    FK(personaId)/Personas
+
+Administradores(personaId)
     PK(personaId)
     FK(personaId)/Personas
 
@@ -891,7 +918,7 @@ MaquinasMusculos(maquinaId, musculoId)
 
 | Elemento del MC | Multiplicidad | Cómo queda en el MR |
 |:---|:---:|:---|
-| Generalización de Persona | {solapada, completa} | Personas, Socios y Entrenadores (ver 7.1) |
+| Generalización de Persona | {solapada, completa} | Personas, Socios, Entrenadores y Administradores (ver 7.1) |
 | contrata (Socio – Matrícula) | 1 : 1 | FK `socioId` en Matriculas, que además es AK para que cada socio tenga una sola matrícula |
 | corresponde a (Plan – Matrícula) | 1 : 0..* | FK `planId` en Matriculas |
 | paga (Socio – Cuota) | 1 : 1..* | FK `socioId` en Cuotas |
@@ -917,47 +944,26 @@ Las multiplicidades mínimas 1..* (por ejemplo, que todo socio tenga al menos un
 
 ### 7.1. Justificación de la estrategia de transformación de jerarquías
 
-El modelo conceptual tiene una jerarquía: **Persona**, con las subclases **Socio** y **Entrenador**, con las restricciones **{solapada, completa}**.
+El modelo conceptual tiene una jerarquía: **Persona**, con las subclases **Socio**, **Entrenador** y **Administrador** con las restricciones **{solapada, completa}**.
 
 - **Solapada:** una misma persona puede ser socia y entrenadora a la vez (Marta, en EP-02).
-- **Completa:** toda persona debe ser socia, entrenadora o ambas cosas (por eso se rechaza a Ana en EP-02).
+- **Completa:** toda persona debe ser socia, entrenadora, administradora o ambas cosas (por eso se rechaza a Ana en EP-02).
 
-Se ha elegido la estrategia de **una relación para cada clase de la jerarquía** (Personas, Socios y Entrenadores). Socios y Entrenadores usan como clave primaria `personaId`, que es a la vez clave ajena a Personas.
+Se ha elegido la estrategia de **una relación para cada clase de la jerarquía** (Personas, Socios, Entrenadores y Administradores). Socios, Entrenadores y Administradores usan como clave primaria `personaId`, que es a la vez clave ajena a Personas.
 
 **Por qué esta estrategia:**
 
-1. **Funciona bien con una jerarquía solapada.** Si Marta es socia y entrenadora, sus datos personales (DNI, nombre, apellidos, teléfono y email) se guardan una sola vez en Personas, y solo aparece su `personaId` en Socios y en Entrenadores. No hay datos repetidos.
+1. **Funciona bien con una jerarquía solapada.** Si Marta es socia y entrenadora (o administradora), sus datos personales (DNI, nombre, apellidos, teléfono y email) se guardan una sola vez en Personas, y solo aparece su `personaId` en Socios y en Entrenadores. No hay datos repetidos.
 2. **Las claves ajenas apuntan al tipo correcto.** Matriculas, Cuotas y Reservas referencian a Socios, y Clases referencia a Entrenadores. Así la propia base de datos impide, por ejemplo, que se asigne una clase a alguien que no es entrenador.
 3. **No genera valores nulos.** Los atributos propios de cada subclase (`fechaNacimiento` y `fechaAlta` de Socio, `especialidad` de Entrenador) están solo en su relación.
 
 **Por qué se descartan las otras dos:**
 
-- **Una relación para cada subclase concreta (solo Socios y Entrenadores):** la jerarquía es completa, así que se podría aplicar. Pero, al ser solapada, una persona que fuese socia y entrenadora tendría sus datos personales duplicados en las dos relaciones. Eso provoca redundancia y posibles incoherencias, por ejemplo cambiar su teléfono en una relación y no en la otra.
-- **Una única relación para toda la jerarquía:** Personas tendría `fechaNacimiento`, `fechaAlta`, `especialidad` y dos indicadores (`esSocio`, `esEntrenador`). Habría muchos valores nulos, y las claves ajenas de Reservas o de Clases no podrían garantizar que la persona referenciada sea realmente socia o entrenadora.
+- **Una relación para cada subclase concreta (solo Socios, Entrenadores y Administradores):** la jerarquía es completa, así que se podría aplicar. Pero, al ser solapada, una persona que fuese socia y entrenadora tendría sus datos personales duplicados en las dos relaciones. Eso provoca redundancia y posibles incoherencias, por ejemplo cambiar su teléfono en una relación y no en la otra.
+- **Una única relación para toda la jerarquía:** Personas tendría `fechaNacimiento`, `fechaAlta`, `especialidad` y dos indicadores (`esSocio`, `esEntrenador`, `esAdministrador`). Habría muchos valores nulos, y las claves ajenas de Reservas o de Clases no podrían garantizar que la persona referenciada sea realmente socia o entrenadora.
 
-**Restricción pendiente:** con esta estrategia, la condición **completa** no se puede garantizar solo con claves. Podría existir una fila en Personas sin su fila en Socios ni en Entrenadores. Esta restricción se controlará en el entregable 3 con un disparador (trigger) o dando de alta a la persona y su subclase dentro de la misma transacción.
+**Restricción pendiente:** con esta estrategia, la condición **completa** no se puede garantizar solo con claves. Podría existir una fila en Personas sin su fila en Socios, Entrenadores ni Administradores. Esta restricción se controlará en el entregable 3 con un disparador (trigger) o dando de alta a la persona y su subclase dentro de la misma transacción.
 
-### 8. Matriz de trazabilidad MC/SQL (opcional):
-
-- Restricciones sobre el MC / Elementos del modelo tecnológico (SQL) (Triggers, checks, etc.)
-- Incluir Reglas de negocio — Constraints/Triggers en las matrices de trazabilidad para el entregable 3
-
-|       | EntidadX   | AsociaciónX  | RestricciónX  | Entidad2 ...   | 
-|:-------|:-------|:-------|:-------|:-------|
-| TABLA-1 |        |        |        |        |
-| TABLA-2 |        |        |        |        |
-| TABLA-3 |        |        |        |        |
-| TABLA-4 |        |        |        |        |
-| TRIG-1 |        |        |        |        |
-| TRIG-2 | X      | X      |        | X      |
-| TRIG-3 |        | X      |        | X      |
-| TRIG-4 |        |        | X      |        |
-| CONST-1 |        |        |        |        |
-| CONST-2 | X      | X      |        | X      |
-| CONST-3 |        | X      |        | X      |
-| CONST-4 |        |        | X      |        |
-
-Se consideran todo tipo de constraints declarativas (aquellas definidas durante el CREATE TABLE).
 -- fin entregable 3 --
 
 ## Referencias

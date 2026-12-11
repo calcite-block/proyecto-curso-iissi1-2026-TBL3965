@@ -28,6 +28,10 @@ INSERT INTO Entrenadores (personaId, especialidad) VALUES
 (3, 'Calistenia'),
 (6, 'Powerlifting');
 
+INSERT INTO Administradores (personaId) VALUES
+  (7),
+  (8);
+
 -- ---------------------------------------------------------------------
 -- Planes de membresía
 -- ---------------------------------------------------------------------

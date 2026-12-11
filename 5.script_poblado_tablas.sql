@@ -1,7 +1,7 @@
 -- =====================================================================
 -- Legion Gym - Datos de prueba (entregable 3)
 -- Grupo L3-ABS-2
--- Ejecutar después de createDB.sql
+-- Ejecutar después de 1.scripts_tablas_restricciones.sql
 -- Los datos siguen los escenarios de prueba del apartado 5.2
 -- =====================================================================
 

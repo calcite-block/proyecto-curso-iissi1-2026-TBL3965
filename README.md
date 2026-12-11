@@ -62,6 +62,8 @@ Con la puesta en marcha de este sistema de gestión, nuestras expectativas son:
 
 ### A
 
+Administrador: Personal encargado de la gestión general, operativa y económica del gimnasio, con permiso para administrar socios, matrículas, planes, pagos, entrenadores, clases, salas, horarios y equipamiento.
+
 Actividad deportiva: Ejercicio o práctica física que se realiza para mejorar la condición física, desarrollar habilidades o mantener un estilo de vida saludable. En el gimnasio, puede realizarse de forma individual o mediante clases dirigidas.
 
 ### C
@@ -382,6 +384,9 @@ El entrenador será el profesional encargado de impartir las clases y actividade
 - Comprobar que el administrador puede asociar a cada máquina los músculos que trabaja.
 
 - Comprobar que el administrador puede consultar las máquinas de una sala y modificar su estado (operativa, en mantenimiento o averiada).
+
+#### R.F.12. Consulta de administradores
+- 
 
 #### 4.1.1. Requisitos de información
 

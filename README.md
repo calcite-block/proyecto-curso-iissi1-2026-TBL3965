@@ -533,7 +533,7 @@ Como socio quiero consultar qué máquinas hay en el gimnasio y qué músculos t
 
 ### 5.1. Diagramas de clases UML
 
-<img src="ModeloConceptualFinal.jpeg" alt="Modelo Conceptual" width="1000">
+<img src="ModeloConceptual.jpeg" alt="Modelo Conceptual" width="1000">
 
 ### 5.2. Escenarios de prueba
 

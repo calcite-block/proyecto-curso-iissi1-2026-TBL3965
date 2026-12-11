@@ -146,7 +146,7 @@ Asimismo, se deberán evitar registros duplicados de matrículas activas cuando 
 
 #### 3.1.2. Gestión de pagos
 
-El sistema deberá permitir registrar y consultar los pagos asociados a las matrículas de los socios. Para cada operación se almacenarán datos como el importe, la fecha, el concepto y el estado del pago.
+El sistema deberá permitir registrar y consultar los pagos asociados a las matrículas de los socios. Para cada operación se almacenarán datos como el importe, la fecha, el método de pago y el estado del pago.
 
 El personal de administración podrá comprobar qué socios tienen pagos pendientes y consultar el historial de operaciones económicas. El sistema deberá mantener diferenciados los pagos realizados, pendientes y rechazados, cuando corresponda.
 
@@ -233,7 +233,7 @@ El entrenador será el profesional encargado de impartir las clases y actividade
   
 - Comprobar que el sistema impide registrar un socio cuando faltan datos obligatorios o cuando los datos introducidos no cumplen los formatos establecidos.
   
-- Se debe aplicar la regla de negocio R.N.06.
+- Se debe aplicar la regla de negocio R.N.10.
 
 #### R.F.02. Consulta de planes
 -   Como administrador del gimnasio quiero consultar los planes de membresía para gestionar las diferentes opciones disponibles para los socios.
@@ -246,7 +246,7 @@ El entrenador será el profesional encargado de impartir las clases y actividade
   
 - Comprobar que el sistema impide crear un plan con datos obligatorios incompletos, una duración no válida o un precio negativo.
   
-- Se debe aplicar la regla de negocio R.N.06 y la regla de negocio R.N.11.
+- Se debe aplicar la regla de negocio R.N.07.
 
 #### R.F.03. Consulta de matrículas
 -   Como administrador del gimnasio quiero consultar las matrículas de los socios, indicando el plan, la fecha de inicio y la fecha de fin para
@@ -267,6 +267,7 @@ El entrenador será el profesional encargado de impartir las clases y actividade
 #### R.F.04. Consulta del estado de la matrícula
 -   Como socio quiero consultar el estado y la fecha de finalización de mi matrícula para saber si mi membresía está activa y cuándo caduca.
 
+
 ##### Prueba de aceptación
 
 - Comprobar que un socio puede consultar su matrícula y visualizar su estado y su fecha de finalización.
@@ -275,7 +276,7 @@ El entrenador será el profesional encargado de impartir las clases y actividade
   
 - Comprobar que un socio únicamente puede consultar la información de sus propias matrículas y no la de otros socios.
   
-- Se debe aplicar la regla de negocio R.N.13.
+- Se debe aplicar la regla de negocio R.N.06 y la regla de negocio R.N.10.
 
 #### R.F.05. Consulta de entrenadores
 -   Como administrador del gimnasio quiero registrar y gestionar los datos de los entrenadores y su especialidad para mantener actualizada la información del personal encargado de las clases.
@@ -287,8 +288,6 @@ El entrenador será el profesional encargado de impartir las clases y actividade
 - Comprobar que el administrador puede consultar la información de un entrenador registrado y modificar sus datos, verificando que los cambios se guardan correctamente.
   
 - Comprobar que el sistema impide registrar un entrenador cuando faltan datos obligatorios o la información introducida no cumple los formatos establecidos.
-  
-- Se debe aplicar la regla de negocio R.N.06.
 
 #### R.F.06. Consulta de clases
 -   Como administrador del gimnasio quiero consultar y gestionar las clases, indicando su nombre, descripción, duración, capacidad máxima, y entrenador para organizar la oferta de actividades del gimnasio.
@@ -305,7 +304,7 @@ El entrenador será el profesional encargado de impartir las clases y actividade
   
 - Comprobar que el sistema impide asignar a un entrenador una clase cuyo horario se solape con otra clase que tenga asignada.
   
-- Se debe aplicar la regla de negocio R.N.03, la regla de negocio R.N.04 y las reglas de negocio R.N.14 y R.N.15.
+- Se debe aplicar la regla de negocio R.N.03, la regla de negocio R.N.08, la regla de negocio R.N.11 y la regla de negocio R.N.12.
 
 #### R.F.07. Consulta de salas
 - Como administrador del gimnasio quiero consultar y gestionar las salas, indicando su capacidad y ubicación para organizar los espacios donde se realizan las clases.
@@ -320,7 +319,7 @@ El entrenador será el profesional encargado de impartir las clases y actividade
   
 - Comprobar que el sistema impide asignar una misma sala a dos clases cuyos horarios se solapen.
   
-- Se debe aplicar la regla de negocio R.N.06 y la regla de negocio R.N.15.
+- Se debe aplicar la regla de negocio R.N.08 y la regla de negocio R.N.12.
 
 #### R.F.08. Consulta de horarios
 - Como administrador del gimnasio quiero establecer y consultar los horarios de las clases para organizar la programación de actividades del gimnasio.
@@ -337,7 +336,7 @@ El entrenador será el profesional encargado de impartir las clases y actividade
   
 - Comprobar que el sistema impide asignar al mismo entrenador dos clases cuyos horarios se solapen.
   
-- Se debe aplicar la regla de negocio R.N.03 y la regla de negocio R.N.15.
+- Se debe aplicar la regla de negocio R.N.03, la regla de negocio R.N.11 y la regla de negocio R.N.12.
 
 #### R.F.09. Consultar de reservas
 - Como socio quiero  consultar mis reservas y cancelar mi asistencia a las clases para poder organizar mi participación en las actividades del gimnasio.
@@ -354,7 +353,7 @@ El entrenador será el profesional encargado de impartir las clases y actividade
   
 - Comprobar que el sistema impide que un socio realice varias reservas para una misma clase.
   
-- Se debe aplicar la regla de negocio R.N.01, la regla de negocio R.N.04, la regla de negocio R.N.05 y la regla de negocio R.N.16.
+- Se debe aplicar la regla de negocio R.N.01, la regla de negocio R.N.04, la regla de negocio R.N.05, la regla de negocio R.N.10 y la regla de negocio R.N.13.
 
 #### R.F.10. Consulta de pagos
 - Como administrador del gimnasio quiero registrar y consultar los pagos realizados por los socios, indicando el importe, la fecha, el método de pago y el estado para llevar un control de los pagos y de las matrículas.
@@ -371,7 +370,18 @@ El entrenador será el profesional encargado de impartir las clases y actividade
  
 - Comprobar que el sistema conserva el estado registrado de cada pago y permite consultar si se encuentra pendiente, realizado o rechazado, según los estados definidos por el sistema.
  
-- Se debe aplicar la regla de negocio R.N.06 y la regla de negocio R.N.11.
+- Se debe aplicar la regla de negocio R.N.09.
+
+#### R.F.11. Consulta de máquinas
+- Como administrador del gimnasio quiero registrar y consultar las máquinas de cada sala, su estado y los músculos que trabajan para controlar el equipamiento del gimnasio.
+
+##### Prueba de aceptación
+
+- Comprobar que el administrador puede registrar una máquina indicando su sala, nombre, tipo, marca, modelo, estado y fecha de adquisición.
+
+- Comprobar que el administrador puede asociar a cada máquina los músculos que trabaja.
+
+- Comprobar que el administrador puede consultar las máquinas de una sala y modificar su estado (operativa, en mantenimiento o averiada).
 
 #### 4.1.1. Requisitos de información
 
@@ -386,7 +396,7 @@ Como entrenador quiero consultar mi agenda de clases y el listado de socios insc
 
 - Comprobar que un entrenador únicamente puede visualizar la información correspondiente a sus propias clases y no las de otros compañeros.
 
-- Se debe aplicar la regla de negocio R.N.03 y la regla de negocio R.N.13.
+- Se debe aplicar la regla de negocio R.N.03.
 
 ##### R.I.02. Consulta del historial de pagos y recibos para socios
 
@@ -395,11 +405,11 @@ Como socio quiero consultar mi historial de pagos realizados y pendientes para l
 **Prueba de aceptación**
 - Comprobar que un socio puede acceder a una pantalla de resumen donde se listan todas sus operaciones económicas (pagos realizados, pendientes o rechazados).
 
-- Comprobar que para cada pago se muestra correctamente la fecha, el importe, el concepto y el estado del mismo.
+- Comprobar que para cada pago se muestra correctamente la fecha, el importe, el método de pago y el estado del mismo.
 
 - Comprobar que un socio únicamente puede consultar sus propios datos de pago y nunca los de otros usuarios del gimnasio.
 
-- Se debe aplicar la regla de negocio R.N.11 y la regla de negocio R.N.13.
+- Se debe aplicar la regla de negocio R.N.09 y la regla de negocio R.N.10.
 
 #### R.I.03. Consulta general de la ocupación de salas y aforos para la administración
 
@@ -413,7 +423,7 @@ Como administrador del gimnasio quiero consultar el estado de ocupación actual 
 
 - Comprobar que la información se actualiza de manera coherente cada vez que se añade una nueva clase o se realiza una reserva.
 
-- Se debe aplicar la regla de negocio R.N.04 y la regla de negocio R.N.15.
+- Se debe aplicar la regla de negocio R.N.04, la regla de negocio R.N.08 y la regla de negocio R.N.12.
 
 #### R.I.04. Consulta de la programación de clases dirigidas para los socios
 
@@ -428,6 +438,18 @@ Como socio quiero consultar la programación completa de clases dirigidas dispon
 - Comprobar que las clases que ya han comenzado o que no disponen de plazas libres se muestran claramente indicadas con su estado correspondiente.
 
 - Se debe aplicar la regla de negocio R.N.01 y la regla de negocio R.N.05.
+
+#### R.I.05. Consulta de máquinas por grupo muscular para los socios
+
+Como socio quiero consultar qué máquinas hay en el gimnasio y qué músculos trabaja cada una para organizar mi entrenamiento libre.
+
+**Prueba de aceptación**
+
+- Comprobar que un socio puede filtrar las máquinas por grupo muscular (pierna, brazo, pecho o espalda).
+
+- Comprobar que para cada máquina se muestra su nombre, la sala en la que está y su estado.
+
+- Comprobar que las máquinas averiadas o en mantenimiento aparecen indicadas como no disponibles.
 
 #### 4.1.2. Reglas de negocio
 
@@ -447,7 +469,7 @@ Como socio quiero consultar la programación completa de clases dirigidas dispon
 -   Se intenta hacer una clase con entrenador, sala, y horario asignados y lo permite.
 
 ##### R.N.04. Capacidad máxima de las clases
--   El número de reservas de una clase no puede superar la capacidad máxima de la sala donde se realiza.
+-   El número de reservas de una clase no puede superar la capacidad máxima de la clase.
 -   Se intenta reservar una clase que ya cumple la capacidad máxima, y no lo permite.
 -   Se intenta reservar una clase que aún no cumple la capacidad máxima y lo permite.
   
@@ -499,11 +521,6 @@ Como socio quiero consultar la programación completa de clases dirigidas dispon
 ### 4.2. Mapa de historias de usuario (opcional)
 
 ### 4.3. Requisitos no funcionales (opcional)
-
-**R.N.F. 01. Título requisito no funcional**
-Como [tipo de usuario]
-quiero [servicio]
-para [razón]
 
 -- fin entregable 1 --
 
@@ -699,6 +716,7 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.I.02 |   | X |   |   |   | X |   |   |   |   |   |   |
 | R.I.03 |   |   |   |   |   |   | X | X | X | X |   |   |
 | R.I.04 | X |   | X |   |   |   | X | X | X | X |   |   |
+| R.I.05 |   |   |   |   |   |   |   |   |   | X | X | X |
 | R.F.01 | X | X |   |   |   |   |   |   |   |   |   |   |
 | R.F.02 |   |   |   | X |   |   |   |   |   |   |   |   |
 | R.F.03 |   | X |   | X | X |   |   |   |   |   |   |   |
@@ -709,6 +727,7 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.F.08 |   |   | X |   |   |   |   | X | X | X |   |   |
 | R.F.09 |   | X |   |   | X |   | X | X | X | X |   |   |
 | R.F.10 |   | X |   |   | X | X |   |   |   |   |   |   |
+| R.F.11 |   |   |   |   |   |   |   |   |   | X | X | X |
 | R.N.01 |   | X |   |   | X |   | X |   |   |   |   |   |
 | R.N.02 |   | X |   |   | X |   |   |   |   |   |   |   |
 | R.N.03 |   |   | X |   |   |   |   | X | X | X |   |   |
@@ -731,6 +750,7 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.I.02 |   |   |   | X |   |   |   |   |   |   |   |
 | R.I.03 |   |   |   |   |   | X | X |   | X |   |   |
 | R.I.04 | X |   |   |   |   | X | X | X | X |   |   |
+| R.I.05 |   |   |   |   |   |   |   |   |   | X | X |
 | R.F.01 | X |   |   |   |   |   |   |   |   |   |   |
 | R.F.02 |   |   |   |   |   |   |   |   |   |   |   |
 | R.F.03 |   | X | X |   |   |   |   |   |   |   |   |
@@ -741,6 +761,7 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.F.08 |   |   |   |   |   |   | X | X | X |   |   |
 | R.F.09 |   | X |   |   | X | X | X |   | X |   |   |
 | R.F.10 |   | X |   | X |   |   |   |   |   |   |   |
+| R.F.11 |   |   |   |   |   |   |   |   |   | X | X |
 | R.N.01 |   | X |   |   | X |   |   |   |   |   |   |
 | R.N.02 |   | X |   |   |   |   |   |   |   |   |   |
 | R.N.03 |   |   |   |   |   |   | X | X | X |   |   |
@@ -763,6 +784,7 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.I.02 |   |   |   |   |   |   |   |   | X | X |   |   |   |
 | R.I.03 |   |   |   | X |   |   |   | X |   |   |   | X |   |
 | R.I.04 |   |   |   | X | X |   |   |   |   |   |   |   |   |
+| R.I.05 |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | R.F.01 |   |   |   |   |   |   |   |   |   | X |   |   |   |
 | R.F.02 |   |   |   |   |   |   | X |   |   |   |   |   |   |
 | R.F.03 |   | X |   |   |   | X |   |   |   |   |   |   |   |
@@ -773,6 +795,7 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.F.08 |   |   | X |   |   |   |   |   |   |   | X | X |   |
 | R.F.09 | X |   |   | X | X |   |   |   |   | X |   |   | X |
 | R.F.10 |   |   |   |   |   |   |   |   | X |   |   |   |   |
+| R.F.11 |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | R.N.01 | X |   |   |   |   |   |   |   |   |   |   |   |   |
 | R.N.02 |   | X |   |   |   |   |   |   |   |   |   |   |   |
 | R.N.03 |   |   | X |   |   |   |   |   |   |   |   |   |   |
@@ -791,12 +814,123 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 
 ## 7. Modelo relacional en 3FN
 
-- Relaciones obtenidas al aplicar la transformación del modelo conceptual.
+Las relaciones se obtienen aplicando al modelo conceptual las reglas de transformación:
 
-### 7.1.  Justificación de la estrategia de transformación de jerarquías
+- Cada entidad se convierte en una relación con una clave primaria artificial (`...Id`).
+- Los atributos que identifican a un objeto en el mundo real se recogen como clave alternativa (AK).
+- Las asociaciones 1:N se representan con una clave ajena (FK) en la relación del lado N.
+- Las asociaciones M:N se representan con una relación intermedia.
+- La jerarquía de Persona se transforma como se justifica en el apartado 7.1.
 
-- si se identificaron jerarquías en el MC.
+```
+Personas(personaId, dni, nombre, apellidos, telefono, email)
+    PK(personaId)
+    AK(dni)
+    AK(email)
 
+Socios(personaId, fechaNacimiento, fechaAlta)
+    PK(personaId)
+    FK(personaId)/Personas
+
+Entrenadores(personaId, especialidad)
+    PK(personaId)
+    FK(personaId)/Personas
+
+Planes(planId, nombre, descripcion, precio, duracion)
+    PK(planId)
+    AK(nombre)
+
+Matriculas(matriculaId, socioId, planId, fechaInicio, fechaFin, estado)
+    PK(matriculaId)
+    AK(socioId)
+    FK(socioId)/Socios
+    FK(planId)/Planes
+
+Cuotas(cuotaId, socioId, fechaCuota, importe, metodoPago, estado)
+    PK(cuotaId)
+    FK(socioId)/Socios
+
+Salas(salaId, nombre, capacidad, ubicacion)
+    PK(salaId)
+    AK(nombre)
+
+Clases(claseId, salaId, entrenadorId, nombre, descripcion, duracion, capacidadMaxima)
+    PK(claseId)
+    FK(salaId)/Salas
+    FK(entrenadorId)/Entrenadores
+
+Horarios(horarioId, claseId, diaSemana, horaInicio, horaFin)
+    PK(horarioId)
+    FK(claseId)/Clases
+
+Reservas(reservaId, socioId, claseId, fechaReserva, estado)
+    PK(reservaId)
+    FK(socioId)/Socios
+    FK(claseId)/Clases
+
+Maquinas(maquinaId, salaId, nombre, tipo, marca, modelo, estado, fechaAdquisicion)
+    PK(maquinaId)
+    FK(salaId)/Salas
+
+Musculos(musculoId, nombre, descripcion)
+    PK(musculoId)
+    AK(nombre)
+
+MaquinasMusculos(maquinaId, musculoId)
+    PK(maquinaId, musculoId)
+    FK(maquinaId)/Maquinas
+    FK(musculoId)/Musculos
+```
+
+### Correspondencia con el modelo conceptual
+
+| Elemento del MC | Multiplicidad | Cómo queda en el MR |
+|:---|:---:|:---|
+| Generalización de Persona | {solapada, completa} | Personas, Socios y Entrenadores (ver 7.1) |
+| contrata (Socio – Matrícula) | 1 : 1 | FK `socioId` en Matriculas, que además es AK para que cada socio tenga una sola matrícula |
+| corresponde a (Plan – Matrícula) | 1 : 0..* | FK `planId` en Matriculas |
+| paga (Socio – Cuota) | 1 : 1..* | FK `socioId` en Cuotas |
+| realiza (Socio – Reserva) | 1 : 0..* | FK `socioId` en Reservas |
+| recibe (Clase – Reserva) | 1 : 0..* | FK `claseId` en Reservas |
+| imparte (Entrenador – Clase) | 1 : 1..* | FK `entrenadorId` en Clases |
+| alberga (Sala – Clase) | 1 : 0..* | FK `salaId` en Clases |
+| tiene (Clase – Horario) | 1 : 1..* | FK `claseId` en Horarios |
+| contiene (Sala – Máquina) | 1 : 1..* | FK `salaId` en Maquinas |
+| trabaja (Máquina – Músculo) | 1..* : 1..* | Relación intermedia MaquinasMusculos |
+
+Las multiplicidades mínimas 1..* (por ejemplo, que todo socio tenga al menos una cuota o que toda clase tenga al menos un horario) no se pueden garantizar solo con claves ajenas. Se controlarán en el entregable 3 con disparadores o insertando los datos dentro de una misma transacción.
+
+### Justificación de la 3FN
+
+- **1FN:** todos los atributos son atómicos. Los músculos que trabaja una máquina no se guardan como una lista dentro de Maquinas, sino en la relación MaquinasMusculos. Los horarios de una clase tampoco se guardan dentro de Clases, sino en Horarios.
+- **2FN:** todas las relaciones con clave simple la cumplen directamente. En MaquinasMusculos, la única con clave compuesta, no hay atributos no clave.
+- **3FN:** no hay dependencias transitivas. Los datos de otra entidad no se copian, sino que se referencian con su clave ajena:
+  - Matriculas guarda `planId`, pero no el precio ni la duración del plan.
+  - Clases guarda `salaId`, pero no la capacidad de la sala.
+  - Reservas guarda `socioId`, pero no el nombre del socio.
+  - Horarios guarda `claseId`, pero no la sala ni el entrenador de la clase.
+
+### 7.1. Justificación de la estrategia de transformación de jerarquías
+
+El modelo conceptual tiene una jerarquía: **Persona**, con las subclases **Socio** y **Entrenador**, con las restricciones **{solapada, completa}**.
+
+- **Solapada:** una misma persona puede ser socia y entrenadora a la vez (Marta, en EP-02).
+- **Completa:** toda persona debe ser socia, entrenadora o ambas cosas (por eso se rechaza a Ana en EP-02).
+
+Se ha elegido la estrategia de **una relación para cada clase de la jerarquía** (Personas, Socios y Entrenadores). Socios y Entrenadores usan como clave primaria `personaId`, que es a la vez clave ajena a Personas.
+
+**Por qué esta estrategia:**
+
+1. **Funciona bien con una jerarquía solapada.** Si Marta es socia y entrenadora, sus datos personales (DNI, nombre, apellidos, teléfono y email) se guardan una sola vez en Personas, y solo aparece su `personaId` en Socios y en Entrenadores. No hay datos repetidos.
+2. **Las claves ajenas apuntan al tipo correcto.** Matriculas, Cuotas y Reservas referencian a Socios, y Clases referencia a Entrenadores. Así la propia base de datos impide, por ejemplo, que se asigne una clase a alguien que no es entrenador.
+3. **No genera valores nulos.** Los atributos propios de cada subclase (`fechaNacimiento` y `fechaAlta` de Socio, `especialidad` de Entrenador) están solo en su relación.
+
+**Por qué se descartan las otras dos:**
+
+- **Una relación para cada subclase concreta (solo Socios y Entrenadores):** la jerarquía es completa, así que se podría aplicar. Pero, al ser solapada, una persona que fuese socia y entrenadora tendría sus datos personales duplicados en las dos relaciones. Eso provoca redundancia y posibles incoherencias, por ejemplo cambiar su teléfono en una relación y no en la otra.
+- **Una única relación para toda la jerarquía:** Personas tendría `fechaNacimiento`, `fechaAlta`, `especialidad` y dos indicadores (`esSocio`, `esEntrenador`). Habría muchos valores nulos, y las claves ajenas de Reservas o de Clases no podrían garantizar que la persona referenciada sea realmente socia o entrenadora.
+
+**Restricción pendiente:** con esta estrategia, la condición **completa** no se puede garantizar solo con claves. Podría existir una fila en Personas sin su fila en Socios ni en Entrenadores. Esta restricción se controlará en el entregable 3 con un disparador (trigger) o dando de alta a la persona y su subclase dentro de la misma transacción.
 
 ### 8. Matriz de trazabilidad MC/SQL (opcional):
 

@@ -13,6 +13,7 @@ DROP TABLE IF EXISTS Salas;
 DROP TABLE IF EXISTS Cuotas;
 DROP TABLE IF EXISTS Matriculas;
 DROP TABLE IF EXISTS Planes;
+DROP TABLE IF EXISTS Administradores;
 DROP TABLE IF EXISTS Entrenadores;
 DROP TABLE IF EXISTS Socios;
 DROP TABLE IF EXISTS Personas;
@@ -50,6 +51,12 @@ CREATE TABLE Entrenadores (
         ON DELETE CASCADE
 );
 
+CREATE TABLE Administradores (
+    personaId INT NOT NULL,
+    PRIMARY KEY (personaId),
+    FOREIGN KEY (personaId) REFERENCES Personas (personaId)
+        ON DELETE CASCADE
+);
 -- ---------------------------------------------------------------------
 -- Planes, matrículas y cuotas
 -- ---------------------------------------------------------------------

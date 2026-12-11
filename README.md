@@ -437,8 +437,8 @@ Como socio quiero consultar la programación completa de clases dirigidas dispon
 
 - Comprobar que las clases que ya han comenzado o que no disponen de plazas libres se muestran claramente indicadas con su estado correspondiente.
 
-- Se debe aplicar la regla de negocio R.N.01 y la regla de negocio R.N.05.
-
+- Se debe aplicar la regla de negocio R.N.04 y la regla de negocio R.N.05.
+  
 #### R.I.05. Consulta de máquinas por grupo muscular para los socios
 
 Como socio quiero consultar qué máquinas hay en el gimnasio y qué músculos trabaja cada una para organizar mi entrenamiento libre.

@@ -577,7 +577,7 @@ En los diagramas de objetos:
 
 **Resultado esperado:** Se acepta a Marta porque la jerarquía es solapada y una persona puede ser socia y entrenadora a la vez. Se rechaza a Ana porque la jerarquía es completa.
 
-<img width="1026" height="518" alt="EP-02" src="https://github.com/user-attachments/assets/c2f85902-d7fe-4189-8e78-f13ac06be1dd" />
+<img width="1026" height="518" alt="EP-02" src="https://github.com/user-attachments/assets/38b2e1cb-4a05-488a-a9ed-a0a23dc09827" />
 
 
 #### EP-03. Reserva con y sin matrícula activa
@@ -588,7 +588,7 @@ En los diagramas de objetos:
 
 **Resultado esperado:** Se registra la reserva de Lucía y se rechaza la de Pablo.
 
-<img width="859" height="669" alt="EP-03" src="https://github.com/user-attachments/assets/b60ce3c7-5805-4140-bf3a-36b96e81b487" />
+<img width="859" height="669" alt="EP-03" src="https://github.com/user-attachments/assets/6e8784e7-ee1d-4c2e-a9ca-465ceaf98381" />
 
 
 #### EP-04. Segunda matrícula activa
@@ -621,7 +621,7 @@ En los diagramas de objetos:
 
 **Resultado esperado:** Se aceptan las dos primeras reservas y se rechaza la tercera. Si se cancelase una reserva activa, Sara podría reservar.
 
-<img width="1351" height="719" alt="EP-06" src="https://github.com/user-attachments/assets/44efdcc2-1fd4-4eb2-8b2a-20025ca54c30" />
+<img width="1351" height="719" alt="EP-06" src="https://github.com/user-attachments/assets/c6067efa-08e9-47ee-ac47-491f5c2ac304" />
 
 
 #### EP-07. Reserva de una clase ya comenzada
@@ -632,7 +632,7 @@ En los diagramas de objetos:
 
 **Resultado esperado:** Se acepta la reserva de Lucía y se rechaza la de Sara.
 
-<img width="929" height="599" alt="EP-07" src="https://github.com/user-attachments/assets/c00fcf9b-6348-496f-bbbe-e273b90caecb" />
+<img width="929" height="599" alt="EP-07" src="https://github.com/user-attachments/assets/0145d9cb-d895-4ccd-be49-7985d4d4e164" />
 
 
 #### EP-08. Validación de matrículas, planes y cuotas
@@ -698,7 +698,7 @@ En los diagramas de objetos:
 
 **Resultado esperado:** Se aceptan `r1` y `r3`, que son de clases distintas, y se rechaza `r2`.
 
-<img width="985" height="577" alt="EP-13" src="https://github.com/user-attachments/assets/1b5b23c1-e4d2-4586-bb75-774f0cefd208" />
+<img width="985" height="577" alt="EP-13" src="https://github.com/user-attachments/assets/93e6cc91-3b7e-4950-be37-fbcb7dfd9929" />
 
 
 

@@ -1,6 +1,5 @@
 -- Legion Gym - Funciones y procedimientos (entregable 3)
 -- Grupo L3-ABS-2
--- Ejecutar despues de 1.scripts_tablas_restricciones.sql
 -- Los dias de la semana se pasan como texto: 'Lunes', 'Martes', 'Miércoles'...
 
 DELIMITER $$

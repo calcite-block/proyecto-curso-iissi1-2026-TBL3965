@@ -15,7 +15,9 @@ INSERT INTO Personas (personaId, dni, nombre, apellidos, telefono, email) VALUES
 (3, '33333333P', 'Marta',  'León Gil',       '600000003', 'marta@example.com'),
 (4, '55555555K', 'Pablo',  'García Ruiz',    '600000004', 'pablo@example.com'),
 (5, '66666666Q', 'Sara',   'Fernández Díaz', '600000005', 'sara@example.com'),
-(6, '77777777B', 'Javier', 'Moreno Vega',    '600000006', 'javier@example.com');
+(6, '77777777B', 'Javier', 'Moreno Vega',    '600000006', 'javier@example.com'),
+(7, '88888888Y', 'Carlos', 'Morales Blanco', '600000007', 'carlos@example.com'),
+(8, '99999999R', 'Paula',  'Sánchez Torres', '600000008', 'paula@example.com');
 
 INSERT INTO Socios (personaId, fechaNacimiento, fechaAlta) VALUES
 (1, '2001-03-14', '2026-09-01'),

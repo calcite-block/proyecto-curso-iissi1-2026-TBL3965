@@ -1,7 +1,5 @@
--- =====================================================================
 -- Legion Gym - Creación de tablas (entregable 3)
 -- Grupo L3-ABS-2
--- =====================================================================
 
 DROP TABLE IF EXISTS MaquinasMusculos;
 DROP TABLE IF EXISTS Musculos;
@@ -18,9 +16,7 @@ DROP TABLE IF EXISTS Entrenadores;
 DROP TABLE IF EXISTS Socios;
 DROP TABLE IF EXISTS Personas;
 
--- ---------------------------------------------------------------------
 -- Jerarquía Persona {solapada, completa}: una tabla por clase
--- ---------------------------------------------------------------------
 CREATE TABLE Personas (
     personaId  INT NOT NULL AUTO_INCREMENT,
     dni        CHAR(9) NOT NULL,
@@ -57,9 +53,7 @@ CREATE TABLE Administradores (
     FOREIGN KEY (personaId) REFERENCES Personas (personaId)
         ON DELETE CASCADE
 );
--- ---------------------------------------------------------------------
 -- Planes, matrículas y cuotas
--- ---------------------------------------------------------------------
 CREATE TABLE Planes (
     planId       INT NOT NULL AUTO_INCREMENT,
     nombre       VARCHAR(50) NOT NULL,
@@ -100,9 +94,7 @@ CREATE TABLE Cuotas (
     CONSTRAINT RN09_importePositivo CHECK (importe > 0)           -- R.N.09
 );
 
--- ---------------------------------------------------------------------
 -- Salas, clases y horarios
--- ---------------------------------------------------------------------
 CREATE TABLE Salas (
     salaId     INT NOT NULL AUTO_INCREMENT,
     nombre     VARCHAR(50) NOT NULL,
@@ -154,9 +146,7 @@ CREATE TABLE Reservas (
         ON DELETE CASCADE
 );
 
--- ---------------------------------------------------------------------
 -- Máquinas y músculos (M:N)
--- ---------------------------------------------------------------------
 CREATE TABLE Maquinas (
     maquinaId         INT NOT NULL AUTO_INCREMENT,
     salaId            INT NOT NULL,

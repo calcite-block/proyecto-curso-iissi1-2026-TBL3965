@@ -540,9 +540,6 @@ Como socio quiero consultar qué máquinas hay en el gimnasio y qué músculos t
 - Se intenta dar de baja o eliminar al último administrador del sistema, y el sistema no lo permite.
 - Se intenta dar de baja a un administrador cuando existe al menos otro administrador activo, y el sistema sí lo permite.
 
-### 4.2. Mapa de historias de usuario (opcional)
-
-### 4.3. Requisitos no funcionales (opcional)
 
 -- fin entregable 1 --
 
@@ -728,7 +725,7 @@ En los diagramas de objetos:
 
 La trazabilidad se divide en tres matrices para que los elementos del modelo conceptual puedan consultarse con claridad. La X indica que el elemento participa en el requisito.
 
-En el modelo, el concepto de pago de los requisitos se representa con la entidad Cuota. Las restricciones son las reglas de negocio R.N.01 a R.N.13 recogidas en el diagrama.
+En el modelo, el concepto de pago de los requisitos se representa con la entidad Cuota. Las restricciones son las reglas de negocio R.N.01 a R.N.14 recogidas en el diagrama.
 
 ### 6.1. Requisitos y entidades
 

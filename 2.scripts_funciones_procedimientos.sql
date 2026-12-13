@@ -103,6 +103,8 @@ END$$
 -- Procedimientos de gestion
 
 DROP PROCEDURE IF EXISTS sp_alta_socio$$
+DROP PROCEDURE IF EXISTS sp_alta_entrenador$$
+DROP PROCEDURE IF EXISTS sp_alta_administrador$$
 DROP PROCEDURE IF EXISTS sp_registrar_matricula$$
 DROP PROCEDURE IF EXISTS sp_renovar_matricula$$
 DROP PROCEDURE IF EXISTS sp_registrar_cuota$$
@@ -153,6 +155,78 @@ BEGIN
 
     COMMIT;
     SET p_socioId = v_personaId;
+END$$
+
+CREATE PROCEDURE sp_alta_entrenador(
+    IN  p_dni          CHAR(9),
+    IN  p_nombre       VARCHAR(50),
+    IN  p_apellidos    VARCHAR(100),
+    IN  p_telefono     VARCHAR(15),
+    IN  p_email        VARCHAR(100),
+    IN  p_especialidad VARCHAR(20),
+    OUT p_entrenadorId INT)
+BEGIN
+    DECLARE v_personaId INT DEFAULT NULL;
+
+    DECLARE EXIT HANDLER FOR SQLEXCEPTION
+    BEGIN
+        ROLLBACK;
+        RESIGNAL;
+    END;
+
+    START TRANSACTION;
+
+    SELECT personaId INTO v_personaId FROM Personas WHERE dni = p_dni;
+
+    IF v_personaId IS NULL THEN
+        INSERT INTO Personas (dni, nombre, apellidos, telefono, email)
+        VALUES (p_dni, p_nombre, p_apellidos, p_telefono, p_email);
+        SET v_personaId = LAST_INSERT_ID();
+    ELSEIF EXISTS (SELECT 1 FROM Entrenadores WHERE personaId = v_personaId) THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Ya existe un entrenador con ese DNI';
+    END IF;
+
+    INSERT INTO Entrenadores (personaId, especialidad)
+    VALUES (v_personaId, p_especialidad);
+
+    COMMIT;
+    SET p_entrenadorId = v_personaId;
+END$$
+
+-- Alta de administrador: crea la persona (si no existe) y el administrador (R.F.12)
+CREATE PROCEDURE sp_alta_administrador(
+    IN  p_dni       CHAR(9),
+    IN  p_nombre    VARCHAR(50),
+    IN  p_apellidos VARCHAR(100),
+    IN  p_telefono  VARCHAR(15),
+    IN  p_email     VARCHAR(100),
+    OUT p_adminId   INT)
+BEGIN
+    DECLARE v_personaId INT DEFAULT NULL;
+
+    DECLARE EXIT HANDLER FOR SQLEXCEPTION
+    BEGIN
+        ROLLBACK;
+        RESIGNAL;
+    END;
+
+    START TRANSACTION;
+
+    SELECT personaId INTO v_personaId FROM Personas WHERE dni = p_dni;
+
+    IF v_personaId IS NULL THEN
+        INSERT INTO Personas (dni, nombre, apellidos, telefono, email)
+        VALUES (p_dni, p_nombre, p_apellidos, p_telefono, p_email);
+        SET v_personaId = LAST_INSERT_ID();
+    ELSEIF EXISTS (SELECT 1 FROM Administradores WHERE personaId = v_personaId) THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Ya existe un administrador con ese DNI';
+    END IF;
+
+    INSERT INTO Administradores (personaId)
+    VALUES (v_personaId);
+
+    COMMIT;
+    SET p_adminId = v_personaId;
 END$$
 
 -- Primera matricula de un socio (R.N.02, R.N.06)

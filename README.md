@@ -15,6 +15,7 @@
 - [5. Modelo conceptual](#5-modelo-conceptual)
 - [6. Matrices de trazabilidad](#6-matrices-de-trazabilidad)
 - [7. Modelo relacional en 3FN](#7-modelo-relacional-en-3fn)
+- [8. Scripts](#8-scripts)
 - [Referencias y bibliografía](#referencias-y-bibliografía)
 
 ## 1. Introducción al problema
@@ -967,6 +968,17 @@ Se ha elegido la estrategia de **una relación para cada clase de la jerarquía*
 - **Una única relación para toda la jerarquía:** Personas tendría `fechaNacimiento`, `fechaAlta`, `especialidad` y tres indicadores (`esSocio`, `esEntrenador`, `esAdministrador`). Habría muchos valores nulos, y las claves ajenas de Reservas o de Clases no podrían garantizar que la persona referenciada sea realmente socia o entrenadora.
 
 **Restricción pendiente:** con esta estrategia, la condición **completa** no se puede garantizar solo con claves. Podría existir una fila en Personas sin su fila en Socios, Entrenadores ni Administradores. Esta restricción se controlará en el entregable 3 con un disparador (trigger) o dando de alta a la persona y su subclase dentro de la misma transacción.
+
+[↑ Volver al índice](#índice)
+
+
+## 8. Scripts
+
+* [Scripts de creación de tablas y restricciones](./1.scripts_tablas_restricciones.sql)
+* [Scripts de creación de funciones y procedimientos](./2.scripts_funciones_procedimientos.sql)
+* [Scripts de cursores y listados de consultas](./3.scripts_cursores_consultas.sql)
+* [Script de creación de triggers](./4.scripts_triggers.sql)
+* [Script de inserción de datos de prueba](./5.script_poblado_tablas.sql)
 
 [↑ Volver al índice](#índice)
 

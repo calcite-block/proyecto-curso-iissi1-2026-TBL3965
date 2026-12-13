@@ -801,6 +801,8 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 
 ### 6.3. Requisitos y restricciones
 
+### 6.3. Requisitos y restricciones
+
 | Requisito | R.N.01 | R.N.02 | R.N.03 | R.N.04 | R.N.05 | R.N.06 | R.N.07 | R.N.08 | R.N.09 | R.N.10 | R.N.11 | R.N.12 | R.N.13 | R.N.14 |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | R.I.01 |   |   | X |   |   |   |   |   |   |   |   |   |   |   |
@@ -820,20 +822,6 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.F.10 |   |   |   |   |   |   |   |   | X |   |   |   |   |   |
 | R.F.11 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | R.F.12 |   |   |   |   |   |   |   |   |   | X |   |   |   | X |
-| R.N.01 | X |   |   |   |   |   |   |   |   |   |   |   |   |   |
-| R.N.02 |   | X |   |   |   |   |   |   |   |   |   |   |   |   |
-| R.N.03 |   |   | X |   |   |   |   |   |   |   |   |   |   |   |
-| R.N.04 |   |   |   | X |   |   |   |   |   |   |   |   |   |   |
-| R.N.05 |   |   |   |   | X |   |   |   |   |   |   |   |   |   |
-| R.N.06 |   |   |   |   |   | X |   |   |   |   |   |   |   |   |
-| R.N.07 |   |   |   |   |   |   | X |   |   |   |   |   |   |   |
-| R.N.08 |   |   |   |   |   |   |   | X |   |   |   |   |   |   |
-| R.N.09 |   |   |   |   |   |   |   |   | X |   |   |   |   |   |
-| R.N.10 |   |   |   |   |   |   |   |   |   | X |   |   |   |   |
-| R.N.11 |   |   |   |   |   |   |   |   |   |   | X |   |   |   |
-| R.N.12 |   |   |   |   |   |   |   |   |   |   |   | X |   |   |
-| R.N.13 |   |   |   |   |   |   |   |   |   |   |   |   | X |   |
-| R.N.14 |   |   |   |   |   |   |   |   |   |   |   |   |   | X |
 
 -- fin entregable 2 --
 

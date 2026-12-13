@@ -1,4 +1,4 @@
-# Gimnasio
+# Legion Gym
 
 ## Miembros del grupo L3-ABS-2
 

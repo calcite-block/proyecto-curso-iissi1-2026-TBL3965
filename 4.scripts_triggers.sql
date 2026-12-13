@@ -306,6 +306,12 @@ BEGIN
         SIGNAL SQLSTATE '45000'
             SET MESSAGE_TEXT = 'R.N.14: no se puede eliminar el ultimo administrador';
     END IF;
+
+    IF NOT EXISTS (SELECT 1 FROM Socios       WHERE personaId = OLD.personaId)
+       AND NOT EXISTS (SELECT 1 FROM Entrenadores WHERE personaId = OLD.personaId) THEN
+        SIGNAL SQLSTATE '45000'
+            SET MESSAGE_TEXT = 'Jerarquia completa: la persona se quedaria sin rol; borrela de Personas';
+    END IF;
 END$$
 
 -- Al borrar una persona, su fila de Administradores se borra en cascada

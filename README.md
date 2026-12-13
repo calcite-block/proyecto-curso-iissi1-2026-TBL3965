@@ -68,6 +68,8 @@ Con la puesta en marcha de este sistema de gestión, nuestras expectativas son:
 2. **Asegurar que se cumplan las normas del centro automáticamente:** Que sea el propio programa el que impida errores habituales, como que alguien reserve con la matrícula caducada, que se supere el aforo máximo de una sala o que se intente reservar una clase que ya ha empezado.
 3. **Mejorar la experiencia diaria en el gimnasio:** Conseguir que tanto la administración como los entrenadores y los socios ahorren tiempo en gestiones, logrando que **Legion Gym** sea referente no solo por sus zonas de culturismo, *powerlifting*, calistenia y *CrossFit*, sino también por lo cómodo y bien organizado que está.
 
+[↑ Volver al índice](#índice)
+
 ## 2. Glosario de términos
 
 ### A
@@ -129,6 +131,8 @@ Reserva: Registro mediante el cual un socio solicita una plaza para participar e
 Sala: Espacio físico del gimnasio destinado a la realización de actividades deportivas o a la ubicación de equipamiento de entrenamiento.
 
 Socio: Persona inscrita en el gimnasio que dispone de una matrícula asociada a un plan de membresía.
+
+[↑ Volver al índice](#índice)
 
 ## 3. Visión general del sistema
 
@@ -229,6 +233,8 @@ El administrador del gimnasio es quien gestiona la información general del gimn
 El socio será el usuario que esté inscrito en el gimnasio y utilice el sistema para consultar y gestionar su actividad. Podrá consultar el estado y la fecha de finalización de su matrícula, visualizar las clases disponibles y sus horarios, realizar o cancelar reservas y consultar la información de sus pagos.
 
 El entrenador será el profesional encargado de impartir las clases y actividades del gimnasio. A través del sistema podrá consultar las clases que tiene asignadas, revisar sus horarios y las salas en las que se desarrollan, así como consultar las reservas de sus clases para conocer la asistencia prevista.
+
+[↑ Volver al índice](#índice)
 
 ## 4. Catálogo de requisitos
 
@@ -550,6 +556,7 @@ Como socio quiero consultar qué máquinas hay en el gimnasio y qué músculos t
 - Se intenta dar de baja o eliminar al último administrador del sistema, y el sistema no lo permite.
 - Se intenta dar de baja a un administrador cuando existe al menos otro administrador activo, y el sistema sí lo permite.
 
+[↑ Volver al índice](#índice)
 
 -- fin entregable 1 --
 
@@ -729,7 +736,7 @@ En los diagramas de objetos:
 
 <img width="985" height="577" alt="EP-13" src="https://github.com/user-attachments/assets/93e6cc91-3b7e-4950-be37-fbcb7dfd9929" />
 
-
+[↑ Volver al índice](#índice)
 
 ## 6. Matrices de trazabilidad
 
@@ -832,6 +839,8 @@ En el modelo, el concepto de pago de los requisitos se representa con la entidad
 | R.F.10 |   |   |   |   |   |   |   |   | X |   |   |   |   |   |
 | R.F.11 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 | R.F.12 |   |   |   |   |   |   |   |   |   | X |   |   |   | X |
+
+[↑ Volver al índice](#índice)
 
 -- fin entregable 2 --
 
@@ -959,6 +968,8 @@ Se ha elegido la estrategia de **una relación para cada clase de la jerarquía*
 
 **Restricción pendiente:** con esta estrategia, la condición **completa** no se puede garantizar solo con claves. Podría existir una fila en Personas sin su fila en Socios, Entrenadores ni Administradores. Esta restricción se controlará en el entregable 3 con un disparador (trigger) o dando de alta a la persona y su subclase dentro de la misma transacción.
 
+[↑ Volver al índice](#índice)
+
 -- fin entregable 3 --
 
 ## Referencias
@@ -966,4 +977,6 @@ Se ha elegido la estrategia de **una relación para cada clase de la jerarquía*
 - Apuntes y material docente de la asignatura Introducción a la Ingeniería del Software y los Sistemas de Información 1.
 - [Documentación oficial de MariaDB](https://mariadb.com/kb/en/).
 - [Especificación oficial de UML](https://www.omg.org/spec/UML/).
+
+[↑ Volver al índice](#índice)
 

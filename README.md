@@ -508,7 +508,7 @@ Como socio quiero consultar qué máquinas hay en el gimnasio y qué músculos t
 ##### R.N.08. Restricciones para asignar capacidades a salas y clases
 -  La capacidad de una sala debe ser un número entero positivo. Ninguna clase podrá tener una capacidad máxima superior a la capacidad de la sala asignada.
 -  Se intenta asignar una capacidad negativa a la sala, y no lo permite.
--  Se intent asignar una capacidad positiva a la sala y lo permite.
+-  Se intenta asignar una capacidad positiva a la sala y lo permite.
 
 ##### R.N.09. Restricciones para registrar pagos
 -  El importe de un pago debe ser superior a cero. El sistema debe validar el importe y los datos obligatorios antes de registrar la operación.
@@ -592,7 +592,7 @@ En los diagramas de objetos:
 
 **Restricción comprobada:** Generalización de Persona.
 
-**Descripción:** Marta es entrenadora de calistenia y también está matriculada como socia. Se intenta registrar además a Ana, de quien solo se conocen sus datos personales, sin ser socia ni entrenadora.
+**Descripción:** Marta es entrenadora de calistenia y también está matriculada como socia. Se intenta registrar además a Ana, de quien solo se conocen sus datos personales, sin ser socia, entrenadora ni administradora.
 
 **Resultado esperado:** Se acepta a Marta porque la jerarquía es solapada y una persona puede ser socia y entrenadora a la vez. Se rechaza a Ana porque la jerarquía es completa.
 
@@ -945,7 +945,7 @@ Se ha elegido la estrategia de **una relación para cada clase de la jerarquía*
 **Por qué se descartan las otras dos:**
 
 - **Una relación para cada subclase concreta (solo Socios, Entrenadores y Administradores):** la jerarquía es completa, así que se podría aplicar. Pero, al ser solapada, una persona que fuese socia y entrenadora tendría sus datos personales duplicados en las dos relaciones. Eso provoca redundancia y posibles incoherencias, por ejemplo cambiar su teléfono en una relación y no en la otra.
-- **Una única relación para toda la jerarquía:** Personas tendría `fechaNacimiento`, `fechaAlta`, `especialidad` y dos indicadores (`esSocio`, `esEntrenador`, `esAdministrador`). Habría muchos valores nulos, y las claves ajenas de Reservas o de Clases no podrían garantizar que la persona referenciada sea realmente socia o entrenadora.
+- **Una única relación para toda la jerarquía:** Personas tendría `fechaNacimiento`, `fechaAlta`, `especialidad` y tres indicadores (`esSocio`, `esEntrenador`, `esAdministrador`). Habría muchos valores nulos, y las claves ajenas de Reservas o de Clases no podrían garantizar que la persona referenciada sea realmente socia o entrenadora.
 
 **Restricción pendiente:** con esta estrategia, la condición **completa** no se puede garantizar solo con claves. Podría existir una fila en Personas sin su fila en Socios, Entrenadores ni Administradores. Esta restricción se controlará en el entregable 3 con un disparador (trigger) o dando de alta a la persona y su subclase dentro de la misma transacción.
 

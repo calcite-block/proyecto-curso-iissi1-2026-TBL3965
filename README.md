@@ -953,4 +953,7 @@ Se ha elegido la estrategia de **una relación para cada clase de la jerarquía*
 
 ## Referencias
 
+- Apuntes y material docente de la asignatura Introducción a la Ingeniería del Software y los Sistemas de Información 1.
+- [Documentación oficial de MariaDB](https://mariadb.com/kb/en/).
+- [Especificación oficial de UML](https://www.omg.org/spec/UML/).
 

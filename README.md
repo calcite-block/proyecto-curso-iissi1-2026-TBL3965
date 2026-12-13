@@ -7,6 +7,16 @@
 1. Khattabi El Inani, Ilias
 1. Ruiz Ojeda, Jose Manuel
 
+## Índice
+- [1. Introducción al problema](#1-introducción-al-problema)
+- [2. Glosario de términos](#2-glosario-de-términos)
+- [3. Visión general del sistema](#3-visión-general-del-sistema)
+- [4. Catálogo de requisitos](#4-catálogo-de-requisitos)
+- [5. Modelo conceptual](#5-modelo-conceptual)
+- [6. Matrices de trazabilidad](#6-matrices-de-trazabilidad)
+- [7. Modelo relacional en 3FN](#7-modelo-relacional-en-3fn)
+- [Referencias y bibliografía](#referencias-y-bibliografía)
+
 ## 1. Introducción al problema
 
 ### 1.1. Contexto y situación actual
